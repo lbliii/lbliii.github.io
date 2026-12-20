@@ -14,3 +14,7 @@ uv run --python 3.14 --with plume-pages==0.4.0 build.py --check
 ```
 
 [Google’s sitemap index guidance](https://developers.google.com/search/docs/crawling-indexing/sitemaps/large-sitemaps) covers directory scope and the per-file limits.
+
+## Discovery checks
+
+Pull requests, main pushes and manual runs verify the redirect, crawler rules, verification file, generated output and live child sitemaps. Run `uv run --python 3.14 --with plume-pages==0.4.0 check_host.py` before the build check above. Each project audits its own exported pages. The host has one forwarding page and no article archive. GitHub Pages still publishes directly from the docs directory.
