@@ -1,0 +1,24 @@
+name: Check project discovery
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  host:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: astral-sh/setup-uv@v8.2.0
+        with:
+          enable-cache: false
+      - name: Verify redirect, robots and Search Console file
+        run: uv run --python 3.14 --with plume-pages==0.4.0 check_host.py
+      - name: Check generated files and live child sitemaps
+        run: uv run --python 3.14 --with plume-pages==0.4.0 build.py --check
