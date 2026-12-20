@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='utf-8'?>
+<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <sitemap>
+    <loc>https://lbliii.github.io/bengal/sitemap.xml</loc>
+  </sitemap>
+  <sitemap>
+    <loc>https://lbliii.github.io/chirp/sitemaps/chirp.xml</loc>
+  </sitemap>
+  <sitemap>
+    <loc>https://lbliii.github.io/kida/sitemaps/kida.xml</loc>
+  </sitemap>
+  <sitemap>
+    <loc>https://lbliii.github.io/lbliii/sitemap.xml</loc>
+  </sitemap>
+  <sitemap>
+    <loc>https://lbliii.github.io/milo-cli/sitemaps/milo-cli.xml</loc>
+  </sitemap>
+  <sitemap>
+    <loc>https://lbliii.github.io/patitas/sitemaps/patitas.xml</loc>
+  </sitemap>
+  <sitemap>
+    <loc>https://lbliii.github.io/plume/sitemaps/plume.xml</loc>
+  </sitemap>
+  <sitemap>
+    <loc>https://lbliii.github.io/pounce/sitemaps/pounce.xml</loc>
+  </sitemap>
+  <sitemap>
+    <loc>https://lbliii.github.io/rosettes/sitemaps/rosettes.xml</loc>
+  </sitemap>
+  <sitemap>
+    <loc>https://lbliii.github.io/zoomies/sitemaps/zoomies.xml</loc>
+  </sitemap>
+</sitemapindex>

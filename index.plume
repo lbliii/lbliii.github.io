@@ -1,0 +1,19 @@
+@plume 1
+title = "Lawrence Lane"
+description = "Python projects and field notes from Lawrence Lane."
+route = "/"
+
+@layout
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lawrence Lane</title>
+  <link rel="canonical" href="https://lbliii.github.io/lbliii/">
+  <meta http-equiv="refresh" content="0; url=https://lbliii.github.io/lbliii/">
+</head>
+<body>
+  <main><a href="/lbliii/">Lawrence Lane’s projects and field notes</a></main>
+</body>
+</html>
